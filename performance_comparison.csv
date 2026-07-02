@@ -1,0 +1,5 @@
+Strategy,Total Return,Sharpe,Sortino,Max Drawdown
+Buy & Hold,107.28%,-,-,-
+Trend Following,68.73%,0.74,0.65,-16.41%
+Mean Reversion,33.65%,0.37,0.40,-30.22%
+Custom,81.52%,0.87,0.93,-16.68%
